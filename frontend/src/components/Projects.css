@@ -1,0 +1,36 @@
+.projects {
+  padding: 8rem 2rem;
+  background: linear-gradient(180deg, #1a2744 0%, #141e33 50%, #1a2744 100%);
+  position: relative;
+}
+
+.projects-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 3rem;
+}
+
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .projects-header {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .projects-header .section-subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
